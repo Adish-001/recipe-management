@@ -1,0 +1,7 @@
+{
+  "name": "Recipe Management API",
+  "version": "1.0.0",
+  "description": "API Documentation for the Recipe Management Prototype",
+  "title": "Recipe API Doc",
+  "url" : "http://localhost:3000/api"
+}
