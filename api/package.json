@@ -1,0 +1,19 @@
+{
+  "name": "recipe-management-api",
+  "version": "1.0.0",
+  "description": "Recipe Management API for CET252",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "apidoc": "apidoc -i . -o ../apidoc"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "apidoc": "^1.2.0"
+  }
+}
