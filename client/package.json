@@ -1,0 +1,13 @@
+{
+  "name": "recipe-management-client",
+  "version": "1.0.0",
+  "description": "Recipe Management Client",
+  "scripts": {
+    "start": "serve . -l 8080",
+    "test": "testcafe chrome tests/ -S -s takeOnFails=true"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1",
+    "testcafe": "^3.4.0"
+  }
+}
