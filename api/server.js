@@ -8,12 +8,13 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
+const path = require('path');
+
+// Serve static files from the CLIENT directory
+app.use(express.static(path.join(__dirname, '../CLIENT')));
+
 // API Routes
 app.use('/api', apiRoutes);
-
-app.get('/', (req, res) => {
-    res.json({ message: "Welcome to the Recipe Management API. Documentation is available at /apidoc" });
-});
 
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
